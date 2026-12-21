@@ -2268,8 +2268,8 @@ const REFERENCIAL_COMPRA =  9.76;  // BCB ref. compra 2026-06-26 (serie desconti
 // operaciones de COMPRA de dólares de los bancos con sus clientes.
 // Fuente: https://www.bcb.gob.bo/tco_reporte_ultima_cotizacion.php
 const OFICIAL_TCO_START = '2026-06-26'; // fecha en que el oficial pasó de fijo (6.96) a TCO de mercado
-const TCO_OFICIAL = 11.75;              // último TCO publicado (2026-12-17) — actualizar vía cron
-const TCO_FECHA   = '2026-12-17';       // fecha de corte del último TCO — actualizar vía cron
+const TCO_OFICIAL = 11.72;              // último TCO publicado (2026-12-18) — actualizar vía cron
+const TCO_FECHA   = '2026-12-18';       // fecha de corte del último TCO — actualizar vía cron
 
 /* ─── Fecha local Bolivia (UTC-4, sin DST) ───────────────────────────────────
    NUNCA usar new Date().toISOString().slice(0,10) para "hoy":
@@ -2370,7 +2370,7 @@ const TCO_DATA = new Map([
   ['2026-12-01',11.92],['2026-12-02',11.98],['2026-12-03',12.04],['2026-12-04',12.04],
   ['2026-12-07',12.07],['2026-12-08',12.03],['2026-12-09',12.02],['2026-12-10',12.09],
   ['2026-12-11',11.9],['2026-12-14',11.84],['2026-12-15',11.82],['2026-12-16',11.8],
-  ['2026-12-17',11.75]
+  ['2026-12-17',11.75],['2026-12-18',11.72]
 ]);
 const _TCO_KEYS = [...TCO_DATA.keys()].sort();
 
@@ -2456,13 +2456,13 @@ const RIN_DATA = [
    Fuente: tco_reporte_ultima_cotizacion.php · se actualiza por día hábil.
    Última actualización: fecha de corte 2026-08-20
 ============================================================ */
-const BANK_RANKING_FECHA = '2026-12-17';
+const BANK_RANKING_FECHA = '2026-12-18';
 const BANK_RANKING = [
-  ['Banco Fortaleza',11.81],['Banco Mercantil Santa Cruz',11.77],['Banco Solidario',11.77],
-  ['Banco Ganadero',11.75],['Banco BISA',11.74],['Banco de Crédito',11.73],
-  ['Banco Económico',11.71],['Banco Nacional de Bolivia',11.61],['Banco Prodem',11.51],
-  ['Banco de la Nación Argentina',11.41],['Banco PyME de la Comunidad',11.41],['Banco FIE',10.81],
-  ['Banco Unión',10.81]
+  ['Banco de Crédito',11.76],['Banco FIE',11.75],['Banco BISA',11.74],
+  ['Banco Fortaleza',11.74],['Banco Solidario',11.73],['Banco Ganadero',11.72],
+  ['Banco Mercantil Santa Cruz',11.71],['Banco Económico',11.67],['Banco Nacional de Bolivia',11.64],
+  ['Banco de la Nación Argentina',11.46],['Banco Prodem',11.45],['Banco PyME de la Comunidad',11.35],
+  ['Banco Unión',10.75]
 ];
 
 function buildReferencialHistory(targetDates) {
